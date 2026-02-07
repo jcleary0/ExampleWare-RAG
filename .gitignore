@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Chroma vector store
+chroma/
+
+# Ollama / model cache
+.ollama/
+
+# OS files
+.DS_Store
+
+# Env vars / secrets
+.env
